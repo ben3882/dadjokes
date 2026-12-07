@@ -1,5 +1,5 @@
 # --- STAGE 1: The Node.js Builder ---
-FROM node:20-alpine AS builder
+FROM node:22-alpine AS builder
 
 # Create a working directory inside the container
 WORKDIR /app
